@@ -1,5 +1,7 @@
 # Tailmonitor
 
+![Tailmonitor icon](docs/icon.svg)
+
 Tailmonitor is a little Tailscale dashboard for Wear OS. I made it because I
 usually only want to glance at which of my devices are online, not open the
 full Tailscale app every time.
